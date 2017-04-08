@@ -17,7 +17,7 @@
 
 # **개발환경**
 * Back-end/Server :python3.6
-* (Front-end) : Python 3.6
+* Front-end : Python 3.6
 
 # ****개발 가이드 라인 문서****
 * Guide Table구성 완료
