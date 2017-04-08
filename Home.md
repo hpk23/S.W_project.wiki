@@ -20,13 +20,13 @@
 * Front-end : Python 3.6
 
 # ****개발 가이드 라인 문서****
-* Guide Table구성 완료
+* Guide Table구성 
 * Guide USER 및 ROLE 설계서
 * Guide Github Milestone 활용방법
 * Guide 개발 Directory & Package 규칙
 * Guide 개발 Naming 규칙
 * Guide 개발 환경 설정 메뉴얼
-* Guide 개발 로그인 세션 & 권한 정책
+
 
 # ****개발일정****
 * 중간고사 이전까지, 팀플과제 4를 모두 수행하고, 개인과제 5까지 완벽하게 수행할 예정.
@@ -40,7 +40,7 @@
       | 정유림 | yulimi        | yulimi94@gmail.com  
 
 # **조별 분류**
-* B조 소개
+* 
 
 # **기타**
 * Markdown Cheatsheet
