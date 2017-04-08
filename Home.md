@@ -40,7 +40,7 @@
       | 정유림 | yulimi        | yulimi94@gmail.com  
 
 # **조별 분류**
-* 
+* 3조 소개 
 
 # **기타**
 * Markdown Cheatsheet
