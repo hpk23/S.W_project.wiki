@@ -40,7 +40,7 @@
       | 정유림 | yulimi        | yulimi94@gmail.com  
 
 # **조별 분류**
-* 
+* http://blog.naver.com/soojin7897/220978657222
 
 # **기타**
 * Markdown Cheatsheet
