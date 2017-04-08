@@ -1,7 +1,6 @@
 # **Welcome to the S.W_project 3조 wiki!**
 
 # **공지사항**
-***
 **개발 취지**
 *  디자인변경 : 사용자 편의성 확대
 *  컨텐츠수정 : 게시판 통/폐합
@@ -15,15 +14,12 @@
 *  Github Code : 서로간의 소스코드를 Github을 통해서 공유하며 서로간의 도움이 될 수 있도록 합니다.
 *  Google Groups : google, kakao talk등 사용, 주요 소통은 Github를 통해서 하겠습니다.
 *  Github Wiki의 Markdown방식이 다소 생소하신 분들은 아래 Markdown Cheatsheet링크를 참조해 주세요.
-***
-**개발환경(Back-end/Server)**
-* python3.6
 
-**개발환경(Front-end)**
-* Python 3.6
+# **개발환경**
+* Back-end/Server :python3.6
+* (Front-end) : Python 3.6
 
 # ****개발 가이드 라인 문서****
-***
 * Guide Table구성 완료
 * Guide USER 및 ROLE 설계서
 * Guide Github Milestone 활용방법
@@ -33,11 +29,9 @@
 * Guide 개발 로그인 세션 & 권한 정책
 
 # ****개발일정****
-***
 * 중간고사 이전까지, 팀플과제 4를 모두 수행하고, 개인과제 5까지 완벽하게 수행할 예정.
 
 # **개발진 조편성**
-***
 | 3조 | 성명   | 아이디         | Gmail | 
 
       | 박광현 | hpk23         | khpark231@gmail.com
@@ -46,9 +40,7 @@
       | 정유림 | yulimi        | yulimi94@gmail.com  
 
 # **조별 분류**
-***
 * B조 소개
 
 # **기타**
-***
 * Markdown Cheatsheet
