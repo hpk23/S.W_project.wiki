@@ -16,8 +16,8 @@
 *  Github Wiki의 Markdown방식이 다소 생소하신 분들은 아래 Markdown Cheatsheet링크를 참조해 주세요.
 
 # **개발환경**
-* Back-end/Server :python3.6
-* Front-end : Python 3.6
+* Back-end/Server :python2.7
+* Front-end : Python 2.7
 
 # ****개발 가이드 라인 문서****
 * Guide Table구성 
