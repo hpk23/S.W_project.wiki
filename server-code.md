@@ -1,4 +1,4 @@
-#coding: utf-8
+``#coding: utf-8
 from socket import *
 from server_thread import *
 from pymongo import MongoClient
@@ -50,4 +50,4 @@ if __name__ == "__main__" :
         except Exception as e :
             print(e)
 
-    tcpSock.close()
+    tcpSock.close()``
