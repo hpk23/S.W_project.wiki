@@ -17,7 +17,7 @@ def create_tcp_socket() :
         sys.exit()
 
     try :
-        sock.bind(ADDR) # 현재 socket에 ADDR변수에 있는 주소를 할당 시킴 
+        sock.bind(ADDR) **현재 socket에 ADDR변수에 있는 주소를 할당 시킴** 
     except error as msg :
         print 'bind 실패 Error Code : ',; print str(msg[0]); print "Message "; print str(msg[1])
         sys.exit()
